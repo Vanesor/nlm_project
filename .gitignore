@@ -1,0 +1,8 @@
+.vscode/
+__pycache__/
+*.pth
+*.log
+logs/
+models/
+plots/
+dataset/
